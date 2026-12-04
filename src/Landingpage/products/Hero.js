@@ -1,7 +1,7 @@
 import React from 'react';
 
 function Hero() {
-    return ( <div className='container ' >
+    return ( <div className='container border-bottom mb-5' >
         <div className='row text-center mt-4 p-5'>
             <h2>Technology</h2>
             <h5 className='text-muted mt-3'>Sleek, modern and intuitive trading platforms</h5>
@@ -9,7 +9,7 @@ function Hero() {
 
         </div>
 
-    </div> );
+    </div> ); 
 }
 
 export default Hero;
