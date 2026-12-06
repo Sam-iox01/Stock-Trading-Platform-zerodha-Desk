@@ -2,7 +2,7 @@ import React from "react";
 
 function Brokerage() {
   return (
-    <div className="container">
+    <div className="container border-bottom ">
       <div className="row text-center mt-5 mb-5">
         <div className="col-4">
           <img src="media/images/pricing0.svg" />
@@ -20,7 +20,7 @@ function Brokerage() {
             intraday trades across equity, currency, and commodity trades.
           </p>
         </div>
-        <div className="col-4">
+        <div className="col-4 mb-5">
           <img src="media/images/pricing0.svg" />
           <h2>Free equality delivery</h2>
           <p className="text-muted mt-4">
