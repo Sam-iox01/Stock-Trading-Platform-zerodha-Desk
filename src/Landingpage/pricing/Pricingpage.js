@@ -6,9 +6,10 @@ import Footer from '../Footer';
 function Pricingpage() {
     return (
     <>
-    <Brokerage/>
-    <Pricing/>
     
+    <Pricing/>
+    <Brokerage/>
+    <Footer/>
 
     </> );
 }
