@@ -28,3 +28,7 @@ code {
   margin : 0 150px;
 
 }
+
+#SupportTicket a {
+  text-decoration: none;
+}
